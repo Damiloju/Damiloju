@@ -30,47 +30,36 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="24" alt="">
-
 <details>
 <summary>What am I working on?</summary>
-<br>
 
 <p align="justify">Most of my time at Veriff goes into Server-Driven UI: moving our verification flows onto our new end-user platform APIs, so they can be configured per customer and shipped faster. I'm also helping build electronic ID (eID) verification for the European market, and I led the move of the iOS SDK's translations to on-demand delivery, which cut its size by 34% across 48 languages with no breaking changes for customers.</p>
 
 </details>
-
-<img src="assets/divider.svg" width="100%" height="24" alt="">
+<img src="assets/divider.svg" width="100%" height="9" alt="">
 
 <details>
 <summary>Where have I worked?</summary>
-<br>
 
 <p align="justify">I'm a Senior Software Engineer at <b>Veriff</b> (2025 – now). Before that I spent three years at <b>Outfunnel</b>, later acquired by Pipedrive, mostly building integrations with HubSpot, Salesforce, Pipedrive and PostHog (including our open-source <a href="https://github.com/outfunnel/posthog-export-plugin">PostHog export plugin</a>), with Kafka carrying customer data between them. I also owned observability there and helped revamp the product's user interface. I started out at <b>The Bulb</b> in Lagos (2019 – 2021), where I was promoted to Team Lead within a year.</p>
 
 </details>
-
-<img src="assets/divider.svg" width="100%" height="24" alt="">
+<img src="assets/divider.svg" width="100%" height="9" alt="">
 
 <details>
 <summary>What did I study?</summary>
-<br>
 
 <p align="justify">I hold an M.Sc. in Software Engineering, focused on embedded systems, from the University of Tartu (2023) and a B.Sc. in Computer Science from McPherson University (2018). I'm also an AWS Certified Solutions Architect – Associate.</p>
 
 </details>
-
-<img src="assets/divider.svg" width="100%" height="24" alt="">
+<img src="assets/divider.svg" width="100%" height="9" alt="">
 
 <details>
 <summary>What do I code in most?</summary>
-<br>
 
 <img src="github-metrics.svg" alt="Most used languages on GitHub">
 
 </details>
-
-<img src="assets/divider.svg" width="100%" height="24" alt="">
 
 <div align="center">
 
