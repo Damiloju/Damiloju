@@ -8,4 +8,6 @@ I build backend systems that are distributed, event-driven and easy to observe. 
 
 **Stack:** TypeScript · Go · Node.js · Kafka · Redis · Kubernetes · AWS · Terraform · OpenTelemetry
 
+![GitHub stats](github-metrics.svg)
+
 [Website](https://thatdamiguy.dev) · [Blog](https://blog.thatdamiguy.dev) · [LinkedIn](https://www.linkedin.com/in/yusufdamiloju) · [Email](mailto:hello@thatdamiguy.dev)
