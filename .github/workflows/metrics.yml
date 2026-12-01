@@ -18,4 +18,5 @@ jobs:
           filename: github-metrics.svg
           base: activity, community, repositories
           plugin_languages: yes
+          plugin_languages_ignored: html, css, shell
           config_timezone: Europe/Tallinn
