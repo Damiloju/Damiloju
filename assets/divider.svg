@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="24" viewBox="0 0 600 24" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="9" viewBox="0 0 600 9" preserveAspectRatio="none">
   <style>
     rect { fill: #d0d7de; }
     @media (prefers-color-scheme: dark) { rect { fill: #30363d; } }
   </style>
-  <rect y="12" width="600" height="1"/>
+  <rect y="4" width="600" height="1"/>
 </svg>
